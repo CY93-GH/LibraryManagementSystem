@@ -1,0 +1,7 @@
+LibraryManagementSystem/bin
+LibraryManagementSystem/obj
+LibraryManagementSystem/obj/Debug/*
+LibraryManagementSystem/obj/Release/*
+LibraryManagementSystem/appsettings.json
+LibraryManagementSystem/launchSettings.json
+.vs
